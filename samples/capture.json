@@ -102,6 +102,12 @@
   ],
   "rows_per_block": 2,
   "workspace_bytes": 240,
+  "plan_fields": [
+    "generation",
+    "group-or-group:view",
+    "mask-axes",
+    "probability"
+  ],
   "tensors": [
     "utt1",
     "utt2",
