@@ -1,0 +1,16 @@
+"""核对采集端提供的样本协议。"""
+import unittest
+
+import numpy
+
+from materials import manifest, read
+
+
+class CaptureTest(unittest.TestCase):
+    def test_capture_examples(self):
+        events = manifest()
+        tensors = {name: read(name) for name in events['tensors']}
+        self.assertTrue(events["frames"][1][2] < events["frames"][0][2]+events["frames"][0][3])
+        self.assertTrue(events["frames"][0][4] == tensors["utt1"].shape[0])
+        self.assertTrue(events["plans"][2][-1] != events["plans"][3][-1])
+        self.assertTrue(events["seed"] > 2**63)
