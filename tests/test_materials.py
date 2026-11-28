@@ -14,3 +14,4 @@ class CaptureTest(unittest.TestCase):
         self.assertTrue(events["frames"][0][4] == tensors["utt1"].shape[0])
         self.assertTrue(events["plans"][2][-1] != events["plans"][3][-1])
         self.assertTrue(events["seed"] > 2**63)
+        self.assertTrue(events["slots_plans"][0][1] < events["frames"][0][3] + events["frames"][1][3] - 2 < events["slots_plans"][2][1])

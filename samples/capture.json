@@ -108,6 +108,54 @@
     "mask-axes",
     "probability"
   ],
+  "slots_plans": [
+    [
+      "pair",
+      3,
+      "frame"
+    ],
+    [
+      "alone",
+      0,
+      "frame"
+    ],
+    [
+      "pair",
+      8,
+      "frame"
+    ]
+  ],
+  "slot_events": [
+    [
+      "offer",
+      "dry"
+    ],
+    [
+      "selection-preview",
+      1
+    ],
+    [
+      "offer",
+      "noisy"
+    ],
+    [
+      "seal",
+      "pair"
+    ],
+    [
+      "lease-packed",
+      1
+    ],
+    [
+      "backward",
+      1,
+      "gradient1"
+    ],
+    [
+      "retry-with-permutation",
+      1
+    ]
+  ],
   "tensors": [
     "utt1",
     "utt2",
