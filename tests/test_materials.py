@@ -1,5 +1,11 @@
 """核对采集端提供的样本协议。"""
+import sys
 import unittest
+from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:  # 兼容从任意 cwd / python -I 启动
+    sys.path.insert(0, str(_ROOT))
 
 import numpy
 
